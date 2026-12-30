@@ -22,3 +22,5 @@
 2026-12-30: Changed main heading to “Madison, Esq.”; adjusted responsive title sizing for the longer line.
 
 2026-12-30: Added user-supplied community service: current dog-rescue volunteering and past legal observer role with the National Lawyers Guild.
+
+2026-12-30: Specified San Diego Animal Sanctuary as the dog-rescue organization, as supplied by user.
