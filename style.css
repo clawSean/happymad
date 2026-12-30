@@ -121,7 +121,7 @@ main { position: relative; }
 .intro { position: relative; z-index: 2; }
 h1 {
   margin-inline-start: -.045em;
-  font-size: min(calc((100vw - 2 * var(--gutter)) / 3.2), 34rem);
+  font-size: min(calc((100vw - 2 * var(--gutter)) / 5.6), 24rem);
   font-weight: 340;
   line-height: .8;
   letter-spacing: -.035em;

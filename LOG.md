@@ -18,3 +18,5 @@
 2026-12-30: Per requested first-person profile correction relayed through JPop’s chat, expanded practice to employment, public entity, and general liability defense; added UW magna cum laude and minors in Diversity and Law, Societies & Justice. These additions are user-supplied, not independently source-verified.
 
 2026-12-30: Final explicit tagline correction: “some say mad, i prefer happy.”
+
+2026-12-30: Changed main heading to “Madison, Esq.”; adjusted responsive title sizing for the longer line.
