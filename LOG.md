@@ -12,3 +12,5 @@
 - 2026-12-30: Added the illustrated San Diego coast and native community service disclosure. Kept the approved profile, credentials, destinations, and tagline intact. Four static assets.
 
 - 2026-12-30: Replaced the framed coastal illustration with an integrated composition: viewport-spanning name, one large form in the shape of the mark, a crested dark ground, and outlines that cross both. Added a self-hosted Fraunces subset and CSS-only motion. Text, links, and facts unchanged. Removed `coast.svg`; five static assets.
+
+2026-12-30: Corrected tagline to user wording: “some say sad, i prefer happy.” No design changes.
