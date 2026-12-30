@@ -26,3 +26,5 @@
 2026-12-30: Specified San Diego Animal Sanctuary as the dog-rescue organization, as supplied by user.
 
 2026-12-30: Added user-supplied professional memberships: Lawyers Club of San Diego and San Diego County Bar Association.
+
+2026-12-30: User approved selected case example and UW fellowship. Personal contribution supplied as investigation/evidence challenging expert; no motion authorship attributed. Team outcome and unnamed international hospitality client per user. Linked firm announcement; USLAW issue located earlier but text unverified. Speaking item remains deferred.
