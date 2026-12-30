@@ -278,3 +278,7 @@ details p { max-width: 56ch; padding: .35rem 0 1.6rem; color: var(--soft); font-
 @keyframes sway { to { rotate: -4deg; scale: 1.035; } }
 @keyframes turn { to { rotate: calc(var(--r) + 1turn); } }
 @keyframes sink { to { translate: 0 16vh; } }
+
+/* Approved compact inline professional suffix. */
+h1.name-inline { display:flex; align-items:baseline; gap:.09em; font-size:min(calc((100vw - 2 * var(--gutter)) / 4.05),22rem); }
+h1.name-inline .esq { font:400 .17em/1 var(--serif); letter-spacing:0; white-space:nowrap; }
