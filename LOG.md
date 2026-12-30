@@ -10,3 +10,5 @@
 - 2026-12-30: Refined the editorial page into a sourced professional profile. Moved the exact tagline directly beneath Madison, replaced empty sections with a brief attorney bio and credentials, and linked to the firm bio, LinkedIn, and State Bar. Removed decorative artwork, redundant navigation and footer. Release is three static assets; no server configuration changes.
 
 - 2026-12-30: Added the illustrated San Diego coast and native community service disclosure. Kept the approved profile, credentials, destinations, and tagline intact. Four static assets.
+
+- 2026-12-30: Replaced the framed coastal illustration with an integrated composition: viewport-spanning name, one large form in the shape of the mark, a crested dark ground, and outlines that cross both. Added a self-hosted Fraunces subset and CSS-only motion. Text, links, and facts unchanged. Removed `coast.svg`; five static assets.
