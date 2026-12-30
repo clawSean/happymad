@@ -24,3 +24,5 @@
 2026-12-30: Added user-supplied community service: current dog-rescue volunteering and past legal observer role with the National Lawyers Guild.
 
 2026-12-30: Specified San Diego Animal Sanctuary as the dog-rescue organization, as supplied by user.
+
+2026-12-30: Added user-supplied professional memberships: Lawyers Club of San Diego and San Diego County Bar Association.
