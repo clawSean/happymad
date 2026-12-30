@@ -2,114 +2,71 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#fff7df">
-  <meta name="description" content="Madison — some sad mad, i prefer happy.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="HappyMad is Madison’s personal site and growing portfolio for selected work and writing.">
   <title>Madison — HappyMad</title>
-  <link rel="icon" href="smile.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
-  <script src="play.js" defer></script>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css?v=editorial">
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="mast wrap">
-    <a class="brand" href="#top" aria-label="HappyMad home"><img src="smile.svg" width="30" height="30" alt=""> happy<span>mad</span></a>
-    <nav aria-label="Main"><a href="#play">Play <span aria-hidden="true">↘</span></a><a href="#work">Work <span aria-hidden="true">↘</span></a></nav>
-  </header>
-  <main id="main">
-    <section class="hero wrap" aria-labelledby="title">
-      <div class="intro">
-        <p class="index"><span>001</span> <span class="rule"></span> Madison’s little corner</p>
-        <h1 id="title">Madison</h1>
-        <p class="tagline">some sad mad,<br class="tag-break"> i prefer <em>happy</em></p>
-        <a class="pill cta" href="#play">Let’s play <span aria-hidden="true">↓</span></a>
-      </div>
-      <div class="poster" id="poster">
-        <div class="poster-head"><span>FIG. 01</span><span>THE MOOD STICKER</span></div>
-        <svg class="mascot" viewBox="0 0 400 345" aria-hidden="true">
-          <defs><pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#8e2037"/></pattern></defs>
-          <ellipse cx="199" cy="298" rx="113" ry="23" fill="url(#dots)" opacity=".65"/>
-          <g class="face">
-            <path d="M302 74c44 52 38 140-17 184-56 45-144 35-188-14C49 191 61 109 112 66c58-48 146-44 190 8Z" fill="#fff7df" stroke="#381525" stroke-width="3"/>
-            <path d="M292 80c42 47 37 124-10 164-50 42-129 38-172-7-44-45-36-121 12-161 48-40 131-39 170 4Z" class="face-fill" stroke="#381525" stroke-width="3"/>
-            <path d="M141 93q19-17 45-18" fill="none" stroke="#fff7df" stroke-width="7" stroke-linecap="round"/>
-            <g fill="#381525">
-              <ellipse cx="165" cy="143" rx="11" ry="23" transform="rotate(-8 165 143)"/>
-              <ellipse cx="231" cy="137" rx="11" ry="23" transform="rotate(-8 231 137)"/>
-            </g>
-            <g fill="#ff7890"><ellipse cx="129" cy="180" rx="23" ry="10"/><ellipse cx="264" cy="170" rx="23" ry="10"/></g>
-            <g stroke="#381525" fill="none" stroke-width="6" stroke-linecap="round">
-              <path class="happy-line" d="M153 186q48 61 88-6M151 186l-7 9m96-15 9 7"/>
-              <path class="mad-line" d="M155 211q31-36 77-7m-84-86 27 9m40-3 25-13"/>
-              <path class="sad-line" d="M162 213q36-38 73-6m-88-85 26-10m40-1 27 7"/>
-            </g>
-          </g>
-          <g fill="#fff7df" stroke="#381525" stroke-width="2.5" stroke-linejoin="round">
-            <path d="M56 51q3 31 28 29-27 3-27 32-2-30-27-29 27-5 26-32Z"/>
-            <path d="M347 132q1 27 23 26-23 2-22 24-4-23-24-22 23-4 23-28Z"/>
-            <path d="M77 260q2 21 20 20-20 3-18 23-3-21-21-21 19-3 19-22Z"/>
-          </g>
-        </svg>
-        <div class="poster-foot"><span id="mood-label">01 / HAPPY</span><button id="flip" class="pill" type="button" hidden>Flip the mood <span aria-hidden="true">↻</span></button></div>
-        <span id="mood-status" class="sr-only" role="status"></span>
-      </div>
-    </section>
+  <div class="page">
+    <header class="masthead">
+      <a class="wordmark" href="#top"><span class="mark" aria-hidden="true"></span>HappyMad</a>
+      <nav aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#writing">Writing</a>
+      </nav>
+    </header>
 
-    <div class="ribbon" aria-hidden="true"><div class="wrap"><span>GOOD MOOD GOODS</span><b>✷</b><span>MADE FOR PLAY</span><b>✷</b><span>NOT THAT SERIOUS</span></div></div>
-
-    <section id="play" class="play wrap" aria-labelledby="play-title">
-      <div class="section-intro">
-        <p class="index"><span>002</span> <span class="rule"></span> The playground</p>
-        <h2 id="play-title">Stamp<br> happy<span>.</span></h2>
-        <p id="booth-guide">Turn on JavaScript to customize and save your postcard.</p>
-      </div>
-      <div class="booth">
-        <div class="booth-top"><span>THE POSTCARD BOOTH</span><span>✷ POST NO. 01</span></div>
-        <div class="preview">
-          <svg id="card" viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Postcard: tiny joy, cherry ink">
-            <defs><pattern id="card-grid" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#c8b79e"/></pattern></defs>
-            <rect width="480" height="300" fill="#fff7df"/>
-            <rect x="12" y="12" width="456" height="276" fill="url(#card-grid)" stroke="#493224" stroke-width="1"/>
-            <path d="M334 37h108v77H334zm16 114h90m-90 26h90m-90 26h90m-90 26h90" fill="none" stroke="#a58970" stroke-dasharray="4 4"/>
-            <g id="ink" color="#a81842">
-              <g transform="translate(171 145) rotate(-9)" stroke="currentColor" fill="#fff7df">
-                <ellipse rx="125" ry="87" stroke-width="4"/>
-                <ellipse rx="116" ry="78" stroke-width="1.5" stroke-dasharray="2 3"/>
-                <text id="stamp-symbol" y="-14" text-anchor="middle" font-family="Georgia,serif" font-size="43" fill="currentColor" stroke="none">✷</text>
-                <text id="stamp-text" y="30" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-weight="bold" font-size="36" fill="currentColor" stroke="none">tiny joy</text>
-              </g>
-              <text x="388" y="91" text-anchor="middle" font-family="Georgia,serif" font-size="39" fill="currentColor">☺</text>
-            </g>
-            <text x="40" y="263" font-family="monospace" font-size="12" font-weight="bold" fill="#381525">WITH LOVE, HAPPYMAD</text>
+    <main id="main" tabindex="-1">
+      <section class="intro" aria-labelledby="name">
+        <div class="introduction">
+          <p class="label eyebrow">Personal site &amp; portfolio</p>
+          <h1 id="name">Madison</h1>
+          <p class="lede">A home for work worth sharing, and room for the things that don’t fit on a résumé.</p>
+        </div>
+        <div class="plate">
+          <svg class="plate-art" viewBox="0 0 360 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+            <path d="M150 340V162a132 132 0 0 1 264 0v178" fill="none" stroke="currentColor" stroke-width="1"/>
+            <path d="M180 340V162a102 102 0 0 1 204 0v178" fill="none" stroke="currentColor" stroke-width="1"/>
+            <path d="M210 340V162a72 72 0 0 1 144 0v178" fill="none" stroke="currentColor" stroke-width="1"/>
+            <circle cx="282" cy="162" r="5" fill="currentColor"/>
           </svg>
+          <p class="tagline">some sad mad, i prefer <em>happy</em></p>
         </div>
-        <form class="controls" id="controls" hidden>
-          <fieldset><legend>01 / Pick a stamp</legend><div class="options">
-            <label><input type="radio" name="stamp" value="joy" checked><span>Tiny joy</span></label>
-            <label><input type="radio" name="stamp" value="love"><span>Big love</span></label>
-            <label><input type="radio" name="stamp" value="oops"><span>Oops!</span></label>
-          </div></fieldset>
-          <fieldset><legend>02 / Pick an ink</legend><div class="options">
-            <label><input type="radio" name="ink" value="cherry" checked><span><i style="--swatch:#a81842"></i>Cherry</span></label>
-            <label><input type="radio" name="ink" value="plum"><span><i style="--swatch:#58358b"></i>Plum</span></label>
-            <label><input type="radio" name="ink" value="leaf"><span><i style="--swatch:#2d6b49"></i>Leaf</span></label>
-          </div></fieldset>
-          <button type="button" class="pill save" id="save">Save postcard <span aria-hidden="true">↓</span></button>
-          <span class="sr-only" id="card-status" role="status"></span>
-        </form>
-      </div>
-    </section>
+      </section>
 
-    <section id="work" class="work">
-      <div class="wrap work-inner">
-        <div><p class="index"><span>003</span> <span class="rule"></span> The work shelf</p>
-          <h2>Room to grow<span>.</span></h2>
-          <p>The portfolio is taking shape. For now, the playground is open.</p>
+      <section class="portfolio" aria-labelledby="portfolio-heading">
+        <div class="section-head">
+          <h2 id="portfolio-heading">The portfolio</h2>
+          <p class="label">In progress</p>
         </div>
-        <div class="note" aria-hidden="true"><b>✿</b><span>WORK IN<br>PROGRESS</span></div>
-      </div>
-    </section>
-  </main>
-  <footer class="wrap"><a class="brand" href="#top"><img src="smile.svg" width="26" height="26" alt=""> happy<span>mad</span></a><a class="back" href="#top">Back to top ↑</a></footer>
+        <div class="index">
+          <section class="entry" id="work" aria-labelledby="work-heading" tabindex="-1">
+            <span class="label number" aria-hidden="true">01</span>
+            <div>
+              <h3 id="work-heading">Selected work</h3>
+              <p>A place for projects, with room to tell the story behind each one.</p>
+            </div>
+          </section>
+          <section class="entry" id="writing" aria-labelledby="writing-heading" tabindex="-1">
+            <span class="label number" aria-hidden="true">02</span>
+            <div>
+              <h3 id="writing-heading">Writing</h3>
+              <p>A place for essays, notes, and ideas worth thinking through.</p>
+            </div>
+          </section>
+        </div>
+        <p class="status">No work or writing has been published here yet.</p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>HappyMad <span aria-hidden="true">/</span> Madison</span>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
+  </div>
 </body>
 </html>
