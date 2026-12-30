@@ -8,3 +8,5 @@
 - 2026-12-30: Replaced the playground with a personal editorial portfolio for Madison. Kept the original tagline; removed the sticker and postcard booth. Published no fictional work, credentials, or contact details. Verified all three public assets and desktop/mobile rendering; no server configuration changes.
 
 - 2026-12-30: Refined the editorial page into a sourced professional profile. Moved the exact tagline directly beneath Madison, replaced empty sections with a brief attorney bio and credentials, and linked to the firm bio, LinkedIn, and State Bar. Removed decorative artwork, redundant navigation and footer. Release is three static assets; no server configuration changes.
+
+- 2026-12-30: Added the illustrated San Diego coast and native community service disclosure. Kept the approved profile, credentials, destinations, and tagline intact. Four static assets.

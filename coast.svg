@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 360">
+  <defs>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#71b4b0"/><stop offset="1" stop-color="#207779"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#f05837"/><stop offset="1" stop-color="#ffac54"/>
+    </linearGradient>
+    <path id="gull" d="M0 0Q12 -4 19 4Q26 -5 42 -5Q27 -2 19 9Q12 1 0 0"/>
+    <path id="tuft" d="M0 0Q-18 -6 -8 -12Q-13 -21 6 -19Q18 -32 41 -25Q65 -28 69 -18Q94 -19 86 -10Q99 -3 78 -1L55 -2L47 1L26 -1Z"/>
+  </defs>
+  <circle cx="319" cy="156" r="97" fill="url(#sun)"/>
+  <g fill="#fff4da">
+    <path d="M85 128l135 -4q17 -11 43 -4l57 5zM338 96l48 -4q15 -12 48 -6l55 7zM178 165l100 -3l26 3z"/>
+  </g>
+  <g fill="#163e46">
+    <use href="#gull" transform="translate(160 90) rotate(-10)"/>
+    <use href="#gull" transform="translate(123 66) scale(.66)"/>
+    <use href="#gull" transform="translate(205 61) scale(.5)"/>
+  </g>
+  <path fill="#d9977d" d="M190 211l80 -10l32 2l51 -13l37 -4l73 -20l73 -3v62z"/>
+  <path fill="#9c7472" d="M300 216l52 -15l32 -3l48 -16l80 -8v49z"/>
+  <path fill="url(#sea)" d="M40 212h620v148H0V340l162 -15l-136 -5l251 -26l-163 -10l96 -17l-201 -7l227 -22l-168 -5l119 -12z"/>
+  <path fill="#ffe2ab" d="M224 212h183l-82 5l47 3l-122 4l69 -6zM258 230h119l-84 5l41 -3zM282 240h66l-34 4zM246 251l112 -3l-49 4zM284 262l42 -4l18 3zM278 278l33 -6l14 2zM252 304l66 -10l-21 7z"/>
+  <path fill="#fff3da" d="M155 245l102 -5l-55 5zM365 232l98 2l-106 3zM356 264l109 -13l-45 9zM30 355l251 -39l-99 23zM182 288l70 -8l-29 6zM233 348l178 -47l-86 29zM121 265l71 1l-6 3z"/>
+  <path fill="#bb5940" d="M660 142l-96 -3l-29 13l-50 8l-15 42l-29 17l-9 20l-38 31l-3 15l-49 31l-42 44h360z"/>
+  <path fill="#fa9a60" d="M460 212l25 -52l39 -4l-16 19l-11 43l1 -26l-25 32l10 -26zM381 298l18 -32l42 -47l26 -2l-33 45l10 -25zM315 350l43 -40l36 -18l-19 24zM531 182l8 -26l36 -9z"/>
+  <path fill="#653e43" d="M340 360l77 -68l23 -10l37 -49l-15 43l46 -27l26 -66l-4 48l47 -66l83 -18v213z"/>
+  <g fill="#123e43">
+    <path d="M603 162q-12 -39 -61 -61l-71 -19l-50 -37l56 30l65 18l-34 -43l50 48l34 17l-16 -34l-1 -37l9 36l18 28l29 -46l-26 60l21 37z"/>
+    <path d="M469 168q17 -23 51 -19q9 -19 37 -12q24 -22 59 -6l44 -16v57l-84 -14l-44 7l-21 -6z"/>
+    <use href="#tuft" transform="translate(391 57) rotate(-6) scale(1.2 .94)"/>
+    <use href="#tuft" transform="translate(465 49) scale(1.55 1.15)"/>
+    <use href="#tuft" transform="translate(442 78) scale(.8 .54)"/>
+    <use href="#tuft" transform="translate(548 82) rotate(4) scale(.77 .62)"/>
+    <use href="#tuft" transform="translate(591 66) scale(1.18 .92)"/>
+    <path d="M330 360q45 -29 88 -24q-4 -14 40 -18q9 -39 54 -30q-1 -30 47 -29q20 -43 66 -33l35 -33v167z"/>
+  </g>
+  <path fill="#37716a" d="M404 47q18 -20 65 -12l-31 3zM486 31q44 -19 86 -6l-37 1zM532 145q33 -29 80 -9l-38 -3zM423 351q60 -31 116 -32l-62 18zM530 310q28 -34 111 -53l-65 29z"/>
+  <g fill="#ff8954">
+    <use href="#tuft" transform="translate(513 310) scale(.24 .34)"/>
+    <use href="#tuft" transform="translate(550 289) scale(.15 .24)"/>
+    <use href="#tuft" transform="translate(589 300) scale(.33 .4)"/>
+    <use href="#tuft" transform="translate(571 319) scale(.17 .29)"/>
+    <use href="#tuft" transform="translate(620 273) scale(.27 .32)"/>
+  </g>
+</svg>
