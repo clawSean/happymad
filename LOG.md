@@ -20,3 +20,5 @@
 2026-12-30: Final explicit tagline correction: “some say mad, i prefer happy.”
 
 2026-12-30: Changed main heading to “Madison, Esq.”; adjusted responsive title sizing for the longer line.
+
+2026-12-30: Added user-supplied community service: current dog-rescue volunteering and past legal observer role with the National Lawyers Guild.
