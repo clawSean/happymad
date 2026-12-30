@@ -1,6 +1,7 @@
 # HappyMad
-A minimal, responsive Madison landing page. Plain HTML and CSS; no dependencies, tracking, or JavaScript.
 
-Live: https://happymad.jpop.cloud
+Madison’s little corner of the web. Flip the mood sticker, ink a postcard, and save your creation as a standalone SVG.
 
-Serve this directory with any static web server.
+**[Play at happymad.jpop.cloud](https://happymad.jpop.cloud)** · [Desktop screenshot](proof/desktop.png) · [Mobile screenshot](proof/mobile.png)
+
+Plain HTML, CSS, JavaScript, and SVG. No dependencies, external fonts, or tracking. Serve this directory with any static web server. To publish the site, copy only `index.html`, `style.css`, `play.js`, and `smile.svg`.
