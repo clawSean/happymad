@@ -1,7 +1,7 @@
 # Status
 
-The editorial portfolio is live at https://happymad.jpop.cloud. It keeps Madison and the original tagline, with sections for selected work and writing. No work has been provided for publication; the site says so explicitly.
+HappyMad is Madison Moreno’s professional profile at https://happymad.jpop.cloud. The original tagline sits directly beneath her name, followed by her civil defense practice, credentials, and professional links. No case details or placeholder portfolio sections appear.
 
-2026-12-30 verification: public HTTPS, HTTP redirect, and byte-for-byte agreement for all three deployable assets. Local and live Chromium passed at 320, 390, 681, 768, 1024, and 1440 CSS pixels: no horizontal overflow or console/network errors; exact hero copy, keyboard navigation and visible focus, mobile taps, reduced motion, and no-JavaScript fallback. Legacy playground assets return 404.
+Release checks: Chromium at 320, 390, 680, 681, 768, 1024, and 1440 CSS pixels, including 320px with page JavaScript disabled. The suite checks exact tagline placement, no overflow, visible keyboard focus, mobile taps, Enter activation, and exact outbound destinations. LinkedIn’s direct logged-out content was not verified.
 
-Live captures: [Desktop](proof/desktop.png) · [Mobile](proof/mobile.png).
+[Design review](docs/design-review.md) · [Desktop capture](proof/desktop.png) · [Mobile capture](proof/mobile.png).
